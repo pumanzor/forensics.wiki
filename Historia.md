@@ -1,0 +1,18 @@
+Una breve historia de la ciencia forense digital
+ Aunque la ciencia forense misma (incluidas las primeras huellas dactilares registradas) ha existido por más de 100 años, el análisis forense digital es mucho más joven en lo que respecta al mundo digital, que ganó popularidad después de la introducción de las computadoras personales en la década de 1980.
+
+Para fines comparativos, al intentar comprender el concepto de medicina forense digital como todavía relativamente nuevo, considere que el primer laboratorio real de ciencias forenses fue desarrollado por el FBI en 1932.
+
+Algunas de las primeras herramientas utilizadas en las investigaciones forenses digitales se desarrollaron en los laboratorios del FBI alrededor de 1984, con investigaciones forenses encabezadas por el CART especializado del FBI (Equipo de Análisis y Respuesta de Computadoras) que fue responsable de ayudar en las investigaciones digitales.
+
+El análisis forense digital como su propio campo creció sustancialmente en la década de 1990, con la colaboración de varias agencias de aplicación de la ley y jefes de división trabajando juntos e incluso reuniéndose regularmente para traer sus conocimientos a la mesa.
+
+Una de las primeras conferencias formales fue organizada por el FBI en 1993. El objetivo principal del evento, llamado la Conferencia Internacional de Aplicación de la Ley de Evidencia Informática, fue abordar la necesidad de normas y procedimientos formales con análisis forense digital y adquisición de pruebas.
+
+Muchas de estas conferencias dieron como resultado la formación de organismos que se ocupan de los estándares forenses digitales y las mejores prácticas. Por ejemplo, el SWGDE fue formado por los Directores del Laboratorio Federal del Delito en 1998. El SWGDE fue responsable de la producción de las mejores prácticas ampliamente adoptadas para la evidencia de la computadora (discutidas más adelante en este capítulo). El SWGDE también colaboró ​​con otras organizaciones, como la muy popular American Society of Crime Laboratory Directors (ASCLD), que se formó en 1973 y desde entonces ha sido instrumental en el desarrollo continuo de mejores prácticas, procedimientos y capacitación en lo que respecta a la medicina forense. ciencia.
+
+Sin embargo, no fue hasta principios de la década de 2000 que el FBI estableció un Laboratorio Forense de Computación Regional (RCFL) formal. En 2002, se estableció la Oficina Nacional de Programas (NPO) y actúa como un organismo central, esencialmente coordinando y apoyando los esfuerzos entre las fuerzas del orden público de RCFL.
+
+Desde entonces, hemos visto varias agencias, como el FBI, la CIA, la NSA y el GCHQ, cada una con sus propias divisiones de delitos cibernéticos completas, laboratorios forense digital completos, agentes locales especializados y agentes de campo, que colaboran asiduamente en un esfuerzo por asumir tareas que pueden ser nada menos que Sisyphean, cuando se considera el rápido crecimiento de la tecnología y el acceso más fácil a Internet e incluso a la Dark Web.
+
+Con el avance de la tecnología, las herramientas para análisis forense digital deben actualizarse regularmente, no solo en la lucha contra el delito cibernético, sino también en la capacidad de proporcionar responsabilidad y recuperar datos perdidos. Hemos recorrido un largo camino desde los días de los disquetes, unidades magnéticas y acceso telefónico a Internet, y ahora tenemos tarjetas SD, unidades de estado sólido y conexiones de internet por fibra óptica a velocidades Gigabit
