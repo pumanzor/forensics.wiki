@@ -8,7 +8,7 @@ Welcome to the forensics wiki!
 
    En la mayoria de los casos, digital forensics involucra el descubrimiento y recuperacion de datos utilizando variados metodos y herramientas disponibles por el investigador, esto implica que no se limita a:
 
-**Recuperacion de datos: **Investigando y recuperando datos que pueden haber sido eliminados, cambiados a diferentes extensiones de archivos e incluso escondidos.
+**Recuperación de datos:** Investigando y recuperando datos que pueden haber sido eliminados, cambiados a diferentes extensiones de archivos e incluso escondidos.
 
 ** Robo de identidad: ** Muchas actividades fraudulentas que van desde el uso de tarjetas de crédito robadas hasta falsos perfiles de redes sociales generalmente implican algún tipo de robo de identidad.
 
