@@ -1,5 +1,7 @@
 Welcome to the forensics wiki!
 
+**Definiciones**
+
 
 Digital forensics involucra la preservacion, adquisicion, documentacion , analisis e interpretacion de evidencia desde varios tipos de medios de almacenamiento encontrados.
 
@@ -9,7 +11,7 @@ En la mayoria de los casos, digital forensics involucra el descubrimiento y recu
 
 Recuperacion de datos: investigando y recuperando datos que pueden haber sido eliminados, cambiados a diferentes extensiones de archivos e incluso escondidos.
 
-Robo de identidad: muchas actividades fraudulentas que van desde el uso de tarjetas de crédito robadas hasta falsos perfiles de redes sociales generalmente implican algún tipo de robo de identidad.
+## Robo de identidad: muchas actividades fraudulentas que van desde el uso de tarjetas de crédito robadas hasta falsos perfiles de redes sociales generalmente implican algún tipo de robo de identidad.
 
 Investigaciones de malware y ransomware: hasta la fecha, el ransomware propagado por troyanos y gusanos a través de redes e Internet son algunas de las mayores amenazas para compañías, organizaciones militares e individuos. El malware también se puede propagar hacia y mediante dispositivos móviles y dispositivos inteligentes.
 
