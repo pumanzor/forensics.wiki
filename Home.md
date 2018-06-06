@@ -10,9 +10,9 @@ Welcome to the forensics wiki!
 
 **Recuperación de datos:** Investigando y recuperando datos que pueden haber sido eliminados, cambiados a diferentes extensiones de archivos e incluso escondidos.
 
-** Robo de identidad: ** Muchas actividades fraudulentas que van desde el uso de tarjetas de crédito robadas hasta falsos perfiles de redes sociales generalmente implican algún tipo de robo de identidad.
+**Robo de identidad:** Muchas actividades fraudulentas que van desde el uso de tarjetas de crédito robadas hasta falsos perfiles de redes sociales generalmente implican algún tipo de robo de identidad.
 
-** Investigaciones de malware y ransomware:** hasta la fecha, el ransomware propagado por troyanos y gusanos a través de redes e Internet son algunas de las mayores amenazas para compañías, organizaciones militares e individuos. El malware también se puede propagar hacia y mediante dispositivos móviles y dispositivos inteligentes.
+**Investigaciones de malware y ransomware:** hasta la fecha, el ransomware propagado por troyanos y gusanos a través de redes e Internet son algunas de las mayores amenazas para compañías, organizaciones militares e individuos. El malware también se puede propagar hacia y mediante dispositivos móviles y dispositivos inteligentes.
 
 
 ** Investigaciones de red e internet: ** Investigando ataques DoS (conocidos como Denial-of-Service) y DoDoS (conocido como DoS distribuido) y rastreando los dispositivos a los que se accede incluyendo impresoras y archivos.
