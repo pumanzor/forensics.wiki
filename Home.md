@@ -34,11 +34,11 @@ Aunque es posible que muchas personas no realicen estudios forenses digitales pa
 
 El objetivo principal de la adhesión a las mejores prácticas establecidas por organizaciones especializadas en análisis forense digital y respuesta a incidentes es mantener la integridad de la evidencia durante la investigación. 
 
-    En el caso de que el trabajo del investigador deba ser examinado y criticado por otro o por una parte contraria, los resultados encontrados por el investigador deben poder recrearse, lo que prueba la integridad de la investigación.
+En el caso de que el trabajo del investigador deba ser examinado y criticado por otro o por una parte contraria, los resultados encontrados por el investigador deben poder recrearse, lo que prueba la integridad de la investigación.
 
-    El objetivo de esto es garantizar que sus métodos se puedan repetir y, si se analizan o analizan, producen los mismos resultados una y otra vez. La metodología utilizada, incluidos los procedimientos y los hallazgos de su investigación, siempre debe permitir el mantenimiento de la integridad de los datos, independientemente de las herramientas que se utilicen.
+El objetivo de esto es garantizar que sus métodos se puedan repetir y, si se analizan o analizan, producen los mismos resultados una y otra vez. La metodología utilizada, incluidos los procedimientos y los hallazgos de su investigación, siempre debe permitir el mantenimiento de la integridad de los datos, independientemente de las herramientas que se utilicen.
 
-    Las mejores prácticas aseguran que la evidencia original no está alterada, o en casos de investigación de dispositivos y datos en un entorno vivo o de producción, muestran pruebas bien documentadas de que se tomaron medidas necesarias durante la investigación para evitar manipulaciones innecesarias de la evidencia, preservando así la integridad de la evidencia. Para aquellos completamente nuevos en las investigaciones, les recomiendo que se familiaricen con algunas de las diversas prácticas y metodologías disponibles y ampliamente practicadas por la comunidad profesional.
+Las mejores prácticas aseguran que la evidencia original no está alterada, o en casos de investigación de dispositivos y datos en un entorno vivo o de producción, muestran pruebas bien documentadas de que se tomaron medidas necesarias durante la investigación para evitar manipulaciones innecesarias de la evidencia, preservando así la integridad de la evidencia. Para aquellos completamente nuevos en las investigaciones, les recomiendo que se familiaricen con algunas de las diversas prácticas y metodologías disponibles y ampliamente practicadas por la comunidad profesional.
 
 Como tal, existen varias pautas y metodologías que uno debería adoptar, o al menos seguir, para garantizar que los exámenes e investigaciones sean forensemente sólidos.
 
