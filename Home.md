@@ -56,3 +56,7 @@ https://www.7safe.com/docs/default-source/default-document-library/acpo_guidelin
 
 Las mejores prácticas de SWGDE para informática forense arrojan luz sobre muchos de los temas cubiertos en los siguientes capítulos, que incluyen:
 
+* Evidence collection and acquisition
+* Investigating devices that are powered on and powered off
+* Evidence handling
+* Analysis and reporting
