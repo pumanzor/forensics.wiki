@@ -22,11 +22,13 @@ Welcome to the forensics wiki!
 
 **Investigaciones sobre pornografía infantil:** Lamentablemente, la realidad es que los niños son ampliamente explotados en Internet y dentro de la Web profunda. Con el uso de tecnología y analistas forenses altamente capacitados, se pueden llevar a cabo investigaciones para derribar anillos de explotación analizando el tráfico de Internet, el historial del navegador, las transacciones de pago, los registros de correo electrónico y las imágenes.
 
+
+***
+
+
 **Metodología forense digital**
 
 Teniendo en cuenta que el análisis forense es una ciencia, el análisis forense digital requiere que se sigan las mejores prácticas y procedimientos apropiados en un esfuerzo por producir los mismos resultados una y otra vez proporcionando pruebas de evidencia, preservación e integridad que puedan replicarse; hazlo.
-
-***
 
 Aunque es posible que muchas personas no realicen estudios forenses digitales para ser utilizados como evidencia en un tribunal de justicia, lo mejor es practicar de tal manera que se pueda aceptar y presentar en un tribunal de justicia. 
 
