@@ -1,8 +1,9 @@
-    Con el objetivo de establecer una política penal común y armonizar la cooperación internacional, en 2001 el Comité de Ministros del Consejo de Europa sancionó el Convenio de Budapest. Al día de hoy se han adherido al convenio más de 56 países de todo el mundo, incluyendo Chile, Costa Rica, República Dominicana, Panamá y recientemente Argentina, en lo que refiere a Latinoamérica. Mientras que Paraguay, México, Colombia y Perú han sido invitados a firmar el acuerdo y están próximos a concretar la adhesión.
+
+ Con el objetivo de establecer una política penal común y armonizar la cooperación internacional, en 2001 el Comité de Ministros del Consejo de Europa sancionó el Convenio de Budapest. Al día de hoy se han adherido al convenio más de 56 países de todo el mundo, incluyendo Chile, Costa Rica, República Dominicana, Panamá y recientemente Argentina, en lo que refiere a Latinoamérica. Mientras que Paraguay, México, Colombia y Perú han sido invitados a firmar el acuerdo y están próximos a concretar la adhesión.
 
 **¿Qué establece el Convenio de Budapest?**
 
-    El convenio tiene cuatro capítulos, en los que además de definirse una serie de terminologías en común, se establecen tres ejes esenciales para hacer frente a los delitos informáticos:
+ El convenio tiene cuatro capítulos, en los que además de definirse una serie de terminologías en común, se establecen tres ejes esenciales para hacer frente a los delitos informáticos:
 
     En el primer eje se aborda el tema de los delitos informáticos, y tiene como objetivo establecer un catálogo de figuras dedicadas a penar las modalidades de criminalidad informática. Es decir, en este capítulo se definen los delitos y se los clasifica en 4 categorías:
 
