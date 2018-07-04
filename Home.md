@@ -47,7 +47,7 @@ Los 2 documentos de mejores prácticas mencionados en este capítulo son:
 * La Guía de Buenas Prácticas de ACPO para Pruebas Digitales
 * Las mejores prácticas de SWGDE para informática forense.
 
-   Aunque fue escrita en 2012, la Asociación de Oficiales de Policía, conocida como ACPO, y que ahora funciona como el Consejo Nacional de Jefes de Policía, o NPCO, presentó un documento en un archivo PDF llamado Guía de Buenas Prácticas ACPO para Evidencia Digital en el mejor prácticas al realizar investigaciones forense digitales, centrándose especialmente en la adquisición de pruebas. 
+   Aunque fue escrita en 2012, la Asociación de Oficiales de Policía, conocida como ACPO, y que ahora funciona como el Consejo Nacional de Jefes de Policía, o NPCO, presentó un documento en un archivo PDF llamado Guía de Buenas Prácticas ACPO para Evidencia Digital en el que de describen las mejores prácticas al realizar investigaciones forense digitales, centrándose especialmente en la adquisición de pruebas. 
 
    La Guía de Buenas Prácticas de ACPO para Pruebas Digitales fue adoptada y cumplida por las agencias de aplicación de la ley en Inglaterra, Gales e Irlanda del Norte y puede descargarse en su totalidad en 
 https://www.7safe.com/docs/default-source/default-document-library/acpo_guidelines_computer_evidence_v4_web.pdf.
