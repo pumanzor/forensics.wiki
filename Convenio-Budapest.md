@@ -29,5 +29,5 @@
 
 Entre los deberes que debe realizar el país una vez adherido al convenio, se destacan por un lado, la designación de un punto de contacto para la red 24×7 (según define el artículo 35 del convenio) con el fin de proveer apoyo y cooperación de forma rápida y efectiva, y por el otro lado, un proceso de adecuación de normas y legislación al convenio de Budapest. Si bien la Argentina se encuentra avanzada en materia de legislación de delitos informáticos y preservación de evidencia digital, aún quedan normas por implementar y procesos por adecuar y mejorar.
 
-La adhesión al convenio es un gran paso en materia de investigación de delitos informáticos, ya que aportará herramientas y procedimientos para seguir luchando contra el cibercrimen. Desde ESET celebramos esta noticia y seguiremos trabajando en la concientización y prevención de delitos y amenazas informáticas.
+La adhesión al convenio es un gran paso en materia de investigación de delitos informáticos, ya que aportará herramientas y procedimientos para seguir luchando contra el cibercrimen. 
 
