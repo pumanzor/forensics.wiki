@@ -45,3 +45,13 @@ Los objetivos principales para la etapa de identificación de una investigación
 La fase de recopilación de datos implica la adquisición y preservación de evidencia y información de validación, así como documentar adecuadamente el proceso. La evidencia en el tribunal tiene que se admisible y utilizable, debe recopilarse de una manera defendible que se adhiere a las mejores prácticas. 
 
 Sin embargo, recopilar datos solo no siempre es suficiente en una investigación. Los datos deben ir acompañados de información de validación (por ejemplo, archivos de registro o consulta) y documentación de los pasos de recolección y preservación realizados. Juntos, los datos recopilados, la información de validación y la documentación permiten un análisis adecuado que puede validarse y defenderse.
+
+La recopilación de datos es una fase crítica en una investigación forense digital. La fase de análisis de datos
+puede volver a ejecutarse y corregirse, si es necesario. Sin embargo, la recopilación incorrecta de datos puede
+provocar problemas graves más adelante durante el análisis, si el error se detecta en absoluto. Si el error
+no se detecta, la recolección incorrecta dará como resultado datos deficientes para el análisis.
+
+Por ejemplo, si la colección era solo una colección parcial, los resultados del análisis pueden subestimar los valores reales. Si la colección incorrecta se detecta durante el proceso de análisis, la recopilación de datos puede ser imposible. 
+
+Este es el caso cuando los datos se purgaron posteriormente o ya no están disponibles porque el propietario de los datos no permitirá el acceso a los datos nuevamente. En resumen, la recopilación de datos es fundamental para las fases posteriores de la investigación y es posible que no haya oportunidades para volver a realizarla.
+
