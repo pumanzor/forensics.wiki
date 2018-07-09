@@ -55,3 +55,12 @@ Por ejemplo, si la colección era solo una colección parcial, los resultados de
 
 Este es el caso cuando los datos se purgaron posteriormente o ya no están disponibles porque el propietario de los datos no permitirá el acceso a los datos nuevamente. En resumen, la recopilación de datos es fundamental para las fases posteriores de la investigación y es posible que no haya oportunidades para volver a realizarla.
 
+Los datos se pueden recopilar utilizando varios métodos diferentes. Estos métodos son los siguientes:
+
+• Recolección física: una adquisición física de cada bit, que puede realizarse en contenedores, volúmenes o dispositivos específicos. La colección es una réplica exacta de cada bit de datos y metadatos. El espacio libre y los archivos eliminados se pueden recuperar utilizando este método.
+
+• Colección lógica: una adquisición de datos activos. La colección es una réplica del contenido informativo y los metadatos, pero no es una recopilación poco a poco.
+
+• Colección dirigida: una colección de contenedores, volúmenes o dispositivos específicos.
+
+La información de validación sirve como un medio para probar qué se recopiló, quién realizó la recopilación y cómo se capturaron todos los datos relevantes. La validación también es crucial para la fase de recolección y las etapas posteriores de una investigación. La recopilación de los datos relevantes es el objetivo principal de cualquier investigación, pero la información de validación es fundamental para garantizar que los datos relevantes se recopilaron correctamente y no se modificaron más tarde. Obviamente, sin los datos, todo el proceso es discutible.
