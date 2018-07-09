@@ -40,3 +40,8 @@ Los objetivos principales para la etapa de identificación de una investigación
     • Documentación completa de las fuentes de información identificadas
     • Evaluación oportuna de las posibles fuentes de evidencia de las partes interesadas clave
 
+## Recolección
+
+La fase de recopilación de datos implica la adquisición y preservación de evidencia y información de validación, así como documentar adecuadamente el proceso. La evidencia en el tribunal tiene que se admisible y utilizable, debe recopilarse de una manera defendible que se adhiere a las mejores prácticas. 
+
+Sin embargo, recopilar datos solo no siempre es suficiente en una investigación. Los datos deben ir acompañados de información de validación (por ejemplo, archivos de registro o consulta) y documentación de los pasos de recolección y preservación realizados. Juntos, los datos recopilados, la información de validación y la documentación permiten un análisis adecuado que puede validarse y defenderse.
