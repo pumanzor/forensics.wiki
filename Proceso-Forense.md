@@ -73,3 +73,11 @@ Las formas primarias de información de validación son valores de hash MD5 / SH
 Si se modifica un archivo o una parte de el, el resumen MD5 o SHA-1 del archivo modificado no coincidirá con el original. De hecho, generar dos archivos diferentes con el mismo valor es virtualmente imposible. 
 
 Por este motivo, los investigadores forenses confían en MD5 o SHA-1 para probar que la evidencia se recopiló con éxito y que los datos analizados coinciden con los datos originales. Todos los datos recopilados deben validarse de alguna manera durante la fase de recopilación antes de pasar al análisis.
+
+Los objetivos de la fase de recopilación son los siguientes:
+
+• Colección forense sólida de fuentes relevantes de evidencia que utilizan las mejores prácticas técnicas y la adhesión a los estándares legales.
+• Documentación completa y adecuada del proceso de recolección.
+• Recopilación de información de verificación (por ejemplo, MD5).
+• Validación de evidencia recolectada.
+• Mantenimiento de la cadena de custodia.
