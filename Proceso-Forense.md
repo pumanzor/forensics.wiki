@@ -81,3 +81,12 @@ Los objetivos de la fase de recopilación son los siguientes:
 • Recopilación de información de verificación (por ejemplo, MD5).
 • Validación de evidencia recolectada.
 • Mantenimiento de la cadena de custodia.
+
+## Análisis
+
+La fase de análisis es el proceso mediante el cual se examina la evidencia recopilada y validada para recopilar y reunir los hechos de una investigación. Existen muchas herramientas y técnicas para convertir los volúmenes de evidencia en hechos. En algunas investigaciones, los requisitos apuntan clara y directamente a los tipos de evidencia y hechos que se necesitan. 
+
+Estas investigaciones pueden involucrar solo una pequeña cantidad de datos o revisión de un problema simple. Por ejemplo, solo se requiere un correo electrónico específico o la investigación se enmarca dentro de un período de tiempo pequeño. 
+
+Otras investigaciones, sin embargo, son grandes y complejas. Los requisitos no identifican claramente un camino directo de investigación. Las herramientas y técnicas en la fase de análisis están diseñadas para ambos tipos de investigaciones y guían la investigación.
+
