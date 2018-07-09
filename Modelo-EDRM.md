@@ -1,8 +1,8 @@
 ## Modelo EDRM
 ---------------------------------------
-  Electronically stored information = ESI
+* Electronically stored information = ESI
 
-  e-discovery = se refiere a cualquier proceso en el que se buscan, localizan, aseguran y buscan datos electrónicos con la intención de usarlos como evidencia en un caso legal civil o penal.
+* e-discovery = se refiere a cualquier proceso en el que se buscan, localizan, aseguran y buscan datos electrónicos con la intención de usarlos como evidencia en un caso legal civil o penal.
 -------------------------------------------
 
 Objetivo: mostrar ESI antes que las audiencias (investigaciones, auditorias, juicios, etc.), especialmente en formas nativas y casi nativas, para obtener más información, validar hechos o posiciones existentes o persuadir a una audiencia.
