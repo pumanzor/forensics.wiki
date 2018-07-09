@@ -100,3 +100,12 @@ Dos de las formas principales en que se juzga el análisis forense son la integr
 
 El sesgo está estrechamente relacionado con la integridad. El sesgo es prejuicio hacia o en contra de una cosa en particular. En el caso del análisis forense, el sesgo es una inclinación a favorecer una línea de pensamiento particular sin dar el mismo peso a otras teorías. El sesgo debe eliminarse o minimizarse tanto como sea posible al realizar el análisis para garantizar la integridad y el análisis objetivo.
 
+Otro concepto clave es la reducción de datos. Las investigaciones forenses pueden involucrar terabytes de datos y millones de archivos y otros puntos de datos. Las realidades prácticas de una investigación pueden no permitir un análisis completo de todo el universo de informacion recopilada. 
+
+Existen técnicas para reducir el volumen de datos a una cantidad más manejable. Esto se realiza utilizando hechos conocidos e interrelación de datos para priorizar los datos por prioridad o eliminar datos del conjunto de datos que se analizarán.
+
+La validación cruzada es el uso de análisis múltiple o pruebas para corroborar el análisis. Este es un concepto clave en medicina forense. Aunque no siempre es posible, la validación cruzada agrega veracidad a los hallazgos al probar aún más la probabilidad de que un hallazgo sea verdadero.
+
+La validación cruzada se debe realizar probando de forma independiente dos conjuntos de datos o formas de análisis y confirmando que los resultados son consistentes.
+
+Los tipos de análisis realizados dependen de varios factores. Los investigadores forenses tienen un arsenal de herramientas y técnicas para analizar la evidencia, y esas herramientas y técnicas se eligen en función de los requisitos de la investigación y los tipos de pruebas. Un ejemplo es el análisis de línea de tiempo, que es una técnica utilizada cuando la cronología es importante y existe información cronológica que puede establecerse. El análisis de línea de tiempo no es importante en todas las investigaciones, por lo que no es útil en todas las investigaciones.
