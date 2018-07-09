@@ -90,3 +90,13 @@ Estas investigaciones pueden involucrar solo una pequeña cantidad de datos o re
 
 Otras investigaciones, sin embargo, son grandes y complejas. Los requisitos no identifican claramente un camino directo de investigación. Las herramientas y técnicas en la fase de análisis están diseñadas para ambos tipos de investigaciones y guían la investigación.
 
+El proceso para analizar la evidencia forense depende de los requisitos de la investigación. Cada caso es diferente, por lo que la fase de análisis es a la vez una ciencia y un arte. La mayoría de las investigaciones están limitadas por algunos hechos conocidos, como un marco de tiempo específico o las personas involucradas. 
+
+El análisis de tales investigaciones limitadas puede comenzar centrándose en los datos de esos períodos de tiempo o involucrando a esas personas. A partir de ahí, el análisis puede expandirse para incluir otras pruebas de corroboración o un nuevo enfoque. 
+
+El análisis puede ser un proceso iterativo de investigación de un subconjunto de información. El análisis también puede enfocarse en una teoría, pero luego expandirse para incluir nueva evidencia o formar una nueva teoría por completo. De todos modos, el análisis debe completarse dentro de los límites prácticos de la investigación.
+
+Dos de las formas principales en que se juzga el análisis forense son la integridad y parcialidad. Integridad, en medicina forense, es un término relativo basado en si los datos relevantes han sido razonablemente considerados y analizados. Excluir evidencia relevante o formas de análisis perjudica la credibilidad del análisis. El punto clave es la razonabilidad de incluir o excluir la evidencia y el análisis. 
+
+El sesgo está estrechamente relacionado con la integridad. El sesgo es prejuicio hacia o en contra de una cosa en particular. En el caso del análisis forense, el sesgo es una inclinación a favorecer una línea de pensamiento particular sin dar el mismo peso a otras teorías. El sesgo debe eliminarse o minimizarse tanto como sea posible al realizar el análisis para garantizar la integridad y el análisis objetivo.
+
