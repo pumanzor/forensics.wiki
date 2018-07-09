@@ -64,3 +64,12 @@ Los datos se pueden recopilar utilizando varios métodos diferentes. Estos méto
 • Colección dirigida: una colección de contenedores, volúmenes o dispositivos específicos.
 
 La información de validación sirve como un medio para probar qué se recopiló, quién realizó la recopilación y cómo se capturaron todos los datos relevantes. La validación también es crucial para la fase de recolección y las etapas posteriores de una investigación. La recopilación de los datos relevantes es el objetivo principal de cualquier investigación, pero la información de validación es fundamental para garantizar que los datos relevantes se recopilaron correctamente y no se modificaron más tarde. Obviamente, sin los datos, todo el proceso es discutible.
+
+
+Un objetivo estrechamente relacionado es recopilar la información de validación junto con los datos.
+
+Las formas primarias de información de validación son valores de hash MD5 / SHA-1, registros de procesos y sistemas y de control. Tanto MD5 como SHA-1 son algoritmos hash que generan un valor único basado en el contenido del archivo que sirve como huella dactilar y puede usarse para autenticar evidencia. 
+
+Si se modifica un archivo o una parte de el, el resumen MD5 o SHA-1 del archivo modificado no coincidirá con el original. De hecho, generar dos archivos diferentes con el mismo valor es virtualmente imposible. 
+
+Por este motivo, los investigadores forenses confían en MD5 o SHA-1 para probar que la evidencia se recopiló con éxito y que los datos analizados coinciden con los datos originales. Todos los datos recopilados deben validarse de alguna manera durante la fase de recopilación antes de pasar al análisis.
