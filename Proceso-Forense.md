@@ -25,3 +25,18 @@ El enfoque de alto nivel tomado en este capitulo comienza con:
 * Evaluar qué sistemas se recolectarán
 
 Además, la fase de identificación también debe incluir un proceso para clasificar las fuentes de datos por prioridad, asegurando que las fuentes de datos no se utilicen posteriormente y/o modifiquen. Este enfoque da como resultado la documentación para respaldar la afirmación de que se examinaron todas las fuentes de datos potencialmente importantes. También proporciona la seguridad de que no se pasaron por alto los principales sistemas. Las principales consideraciones para cada fuente son las siguientes:
+
+    • Calidad de los datos
+    • Documentación de apoyo
+    • Validar los datos recopilados
+    • Sistemas anteriores donde residían los datos
+    • Cómo entran y salen los datos del sistema
+    • Los formatos disponibles para extracción
+    • Qué tan bien los datos cumplen con los requisitos de la información recolectada.
+
+Los objetivos principales para la etapa de identificación de una investigación son los siguientes:
+
+    • Identificación adecuada y documentación de fuentes potencialmente relevantes de la evidencia
+    • Documentación completa de las fuentes de información identificadas
+    • Evaluación oportuna de las posibles fuentes de evidencia de las partes interesadas clave
+
