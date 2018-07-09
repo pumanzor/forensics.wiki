@@ -131,3 +131,11 @@ Los objetivos principales de la fase de análisis son los siguientes:
 La fase final en el proceso forense es la presentación de los hallazgos. Los hallazgos se pueden presentar de diferentes maneras, como un informe escrito de un experto, presentaciones gráficas o testimonios. Independientemente del formato, la clave para una presentación exitosa es demostrar claramente los hallazgos y el proceso por el cual se derivaron los hallazgos. El proceso y los hallazgos deben presentarse de una manera que la audiencia pueda entender fácilmente. 
 
 No es necesario presentar toda la información sobre las fases del proceso o los hallazgos. En cambio, el enfoque debe estar en los hallazgos críticos a un nivel de detalle que sea lo suficientemente completo. La documentación, como los formularios de cadena de custodia, puede no necesitar ser incluida, pero debería estar disponible en caso de necesidad.
+
+Los objetivos de la fase de presentación son los siguientes:
+
+• Evidencia clara y convincente
+• Análisis que separa la señal del ruido
+• Citación adecuada de la evidencia de origen
+• Disponibilidad de la cadena de custodia y documentación de validación
+• Gestión de datos posterior a la investigación
