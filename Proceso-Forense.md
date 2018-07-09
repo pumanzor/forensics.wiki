@@ -109,3 +109,20 @@ La validación cruzada es el uso de análisis múltiple o pruebas para corrobora
 La validación cruzada se debe realizar probando de forma independiente dos conjuntos de datos o formas de análisis y confirmando que los resultados son consistentes.
 
 Los tipos de análisis realizados dependen de varios factores. Los investigadores forenses tienen un arsenal de herramientas y técnicas para analizar la evidencia, y esas herramientas y técnicas se eligen en función de los requisitos de la investigación y los tipos de pruebas. Un ejemplo es el análisis de línea de tiempo, que es una técnica utilizada cuando la cronología es importante y existe información cronológica que puede establecerse. El análisis de línea de tiempo no es importante en todas las investigaciones, por lo que no es útil en todas las investigaciones.
+
+En otros casos, puede ser necesario el análisis de patrones o la detección de anomalías. Si bien algunas investigaciones solo requieren una única herramienta o técnica, la mayoría de las investigaciones requieren una combinación de herramientas y técnicas. Las siguientes preguntas pueden ayudar al investigador a determinar qué herramientas y técnicas elegir:
+
+• ¿Cuáles son los requisitos de la investigación?
+• ¿Qué limitaciones prácticas existen?
+• ¿Qué información está disponible?
+• ¿Qué se sabe sobre la evidencia?
+
+La documentación de los hallazgos y el proceso de análisis deben mantenerse cuidadosamente durante todo el proceso. La evidencia forense es compleja. Analizar la evidencia forense puede ser aún más complejo. Sin la documentación adecuada, los hallazgos no son claros ni defendibles. Un investigador puede ir por el camino del análisis de datos e información relacionada, a veces, vinculando cientos de hallazgos, y sin documentación, detallando que el análisis completo es imposible. Para evitar esto, un investigador debe detallar cuidadosamente la evidencia involucrada, el análisis realizado, los hallazgos del análisis y las interrelaciones entre análisis múltiples.
+
+Los objetivos principales de la fase de análisis son los siguientes:
+
+• Análisis imparcial y objetivo
+• Reducción de la complejidad de los datos
+• Validación cruzada de los hallazgos
+• Aplicación de estándares aceptados
+
