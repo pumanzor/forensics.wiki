@@ -27,4 +27,4 @@ Análisis: evaluación de ESI para contenido y contexto, incluidos patrones clav
 
 Producción - Entregando ESI a otros en formas apropiadas y utilizando los mecanismos de entrega apropiados.
 
-Presentación: mostrar ESI ante audiencias (en deposiciones, audiencias, juicios, etc.), especialmente en formas nativas y casi nativas, para obtener más información, validar hechos o posiciones existentes o persuadir a una audiencia.
+Presentación: mostrar ESI ante audiencias (audiencias, juicios, etc.), especialmente en formas nativas y casi nativas, para obtener más información, validar hechos o posiciones existentes o persuadir a una audiencia.
