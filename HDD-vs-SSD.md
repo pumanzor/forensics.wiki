@@ -54,3 +54,11 @@ Las unidades actuales usan rampas para descargar los cabezales; el brazo se muev
 
 
 El cabezal de lectura funciona siguiendo el mismo principio pero invertido y también consiste en una bobina de película delgada enrollada alrededor de un núcleo que es más estrecho que el cabezal de escritura. La bobina utiliza el efecto magneto-resistivo que capta la polarización y envía una corriente, que luego puede traducirse en un 0 o en 1.
+
+La unidad más pequeña de información registrada en medios magnéticos es de un bit. Estos bits están dispuestos en formas circulares en las pistas alrededor del disco. Un disco duro típico contiene de 70,000 a 100,000 pistas en cada superficie
+
+Para escribir en una nueva pista, la cabeza de escritura se mueve por el brazo a la siguiente posición en el radio. 
+
+Todos los datos están escritos en bloques de datos de 512 bytes que se graban secuencialmente a lo largo de la pista. Dado que un disco duro consta de múltiples discos grabables en ambas superficies y solo un brazo actuador, que consta de múltiples controles deslizantes y cabezales, se usa un cabezal por separado para cada superficie. Todas las cabezas tienen la misma posición en su superficie correspondiente; la pista más externa en cualquier superficie es la pista 0 y todas las pistas juntas se llaman cilindros 0 (cyl 0). 
+
+El uso de direcciones de cilindro puede aumentar la velocidad de acceso de los fabricantes, ya que varios cabezales pueden leer simultáneamente. Cada pista se divide en sectores, también llamados servo sectores. Cada sector tiene típicamente 512 bytes de ancho y se dirige desde 1 para cada pista. Para identificar sectores y pistas, se escriben patrones magnéticos especiales en el disco durante la producción 
