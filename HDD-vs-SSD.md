@@ -13,3 +13,16 @@ Los altos costos de producción ralentizaron la adopción de SSD, pero se prevé
 
 ![ventas](https://github.com/pumanzor/forensics/blob/master/images/enviosssd.png)
 
+
+## Arquitectura de unidades de disco duro y flash
+
+Hay una gran diferencia en la arquitectura entre las dos tecnologías de memoria flash y discos duros. Mientras que los discos duros guardan datos en discos giratorios en forma de áreas magnetizadas, una memoria flash no consta de partes móviles, lo que implica múltiples ventajas en el consumo de energía, velocidad de lectura/escritura y robustez.
+
+## Arquitectura de las unidades de disco duro o HDD
+
+Las unidades de disco duro convencionales HDD almacenan datos en discos giratorios de aluminio o vidrio, cubiertos con un material magnético delgado. Estos discos giran mediante un motor que está montado en un eje a través de un orificio en el centro del disco y dependiendo de la aplicación, la velocidad varía entre 6.000 y 15.000 revoluciones por minuto. 
+
+En las computadoras de escritorio, las velocidades de 7.200 rpm son estándar, mientras que en las aplicaciones de alto rendimiento, 10k o 15k rpm es más común. Diferentes proveedores utilizan diferentes cantidades de estos discos uno encima del otro para multiplicar el espacio de almacenamiento.
+
+
+
