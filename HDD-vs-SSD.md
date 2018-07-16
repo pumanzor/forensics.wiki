@@ -52,7 +52,7 @@ Las unidades actuales usan rampas para descargar los cabezales; el brazo se muev
 
 ![head](https://github.com/pumanzor/forensics/blob/master/images/headhdd.png)
 
-https://github.com/pumanzor/forensics/blob/master/images/pmr.png
+![pmr](https://github.com/pumanzor/forensics/blob/master/images/pmr.png)
 
 
 El cabezal de lectura funciona siguiendo el mismo principio pero invertido y también consiste en una bobina de película delgada enrollada alrededor de un núcleo que es más estrecho que el cabezal de escritura. La bobina utiliza el efecto magneto-resistivo que capta la polarización y envía una corriente, que luego puede traducirse en un 0 o en 1.
