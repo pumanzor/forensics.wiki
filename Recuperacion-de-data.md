@@ -15,3 +15,10 @@ Debido a que la mayoría del software depende de las llamadas y funciones del si
 
 Ahora Supongamos que tiene un disco en recuperación, lo conecta y en ese momento se da cuenta de que esta protegido por contraseña, ud hace bypass de la clave y recupera todos los archivos que pudo extraer el software de recuperacion, pero lamentablemente los archivos que fueron recuperados en el paso anterior no corresponden a los archivos a recuperar si no que se tratan de archivos que fueron borrados previamente antes de poner la contraseña.
 
+---------------------
+
+Fase de recuperacion
+
+
+
+
