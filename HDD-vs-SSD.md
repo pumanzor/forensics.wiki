@@ -10,3 +10,6 @@ Si bien las unidades de disco duro eran sensibles a los golpes debido a las part
 
 Los altos costos de producción ralentizaron la adopción de SSD, pero se prevé que los envíos mundiales de SSD aumentarán al menos un 600% entre 2012 y 2017, según lo manifestado por los investigadores de mercado. La Figura siguiente muestra que, para el año 2015, se prevé que el envío de discos SSD constituirá más de un tercio de los envíos mundiales de dispositivos de almacenamiento informático.
 
+
+![ventas](https://github.com/pumanzor/forensics/blob/master/images/enviosssd.png)
+
