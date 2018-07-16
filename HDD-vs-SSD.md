@@ -62,3 +62,11 @@ Para escribir en una nueva pista, la cabeza de escritura se mueve por el brazo a
 Todos los datos están escritos en bloques de datos de 512 bytes que se graban secuencialmente a lo largo de la pista. Dado que un disco duro consta de múltiples discos grabables en ambas superficies y solo un brazo actuador, que consta de múltiples controles deslizantes y cabezales, se usa un cabezal por separado para cada superficie. Todas las cabezas tienen la misma posición en su superficie correspondiente; la pista más externa en cualquier superficie es la pista 0 y todas las pistas juntas se llaman cilindros 0 (cyl 0). 
 
 El uso de direcciones de cilindro puede aumentar la velocidad de acceso de los fabricantes, ya que varios cabezales pueden leer simultáneamente. Cada pista se divide en sectores, también llamados servo sectores. Cada sector tiene típicamente 512 bytes de ancho y se dirige desde 1 para cada pista. Para identificar sectores y pistas, se escriben patrones magnéticos especiales en el disco durante la producción 
+
+Sector
+
+Cada sector consiste en un encabezado, datos y tráiler. Ahora, lo que sucede en realidad es que en el encabezado tiene información sobre el sector en sí, de modo que cuando lo lea el cabezal magnético, se puede realizar un control. Algo así como el firmware dice "Dame el sector 423", el cabezal magnético recibe las coordenadas CHS, las lee y comprueba si el encabezado del sector dice "Soy el sector 423". Si todo es correcto, entonces se ha logrado ir a buscar este sector. De lo contrario, esto desencadena un procedimiento de error.
+
+![sector](https://github.com/pumanzor/forensics/blob/master/images/sektor-hdd2.jpg)
+
+Ahora el trailer es algo muy importante. Realiza una autoverificación del sector. Se ejecuta cada vez que el sector ha sido leído o escrito. Si el chequeo no está bien, entonces responde que este sector está dañado o es ilegible, lo que significa que algo malo ha sucedido y los datos en este sector no se pueden verificar si son correctos o simplemente son elementos aleatorios de impulsos magnéticos.
