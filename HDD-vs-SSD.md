@@ -33,3 +33,8 @@ La superficie es muy lisa para proporcionar una lectura uniforme a las cabezas. 
 Este efecto solo existe cuando los discos están en movimiento; de lo contrario, la cabeza estará en contacto con el disco. Por lo tanto, para evitar que las cabezas toquen la superficie de los discos mientras están quietos, se han usado dos enfoques diferentes. Los discos anteriores usaban una llamada zona de aterrizaje, un pequeño anillo en el disco cerca del centro con una textura apropiada. El brazo arrastraría la cabeza hacia este anillo antes de que la unidad se apague y los discos dejen de moverse.
 
 Las unidades actuales usan rampas para descargar los cabezales; el brazo se mueve sobre una rampa que levanta las cabezas y las lleva a una posición de estacionamiento. Solo después de que los discos comiencen a girar con cierta velocidad, las cabezas se moverán a los discos. A esta velocidad, como se dijo, la cabeza flota sobre el disco debido a sus propiedades aerodinámicas. El cabezal de escritura, comúnmente conocido como cabezal inductivo de película fina (cabezal TFI), consiste en una fina bobina de película que produce un campo magnético cuando la corriente pasa a través de la bobina. El elemento sobre el que se apoya la bobina, conocido como núcleo, tiene un pequeño espacio en la parte inferior.
+
+![head](https://github.com/pumanzor/forensics/blob/master/images/headhdd.png)
+
+
+El cabezal de lectura funciona siguiendo el mismo principio pero invertido y también consiste en una bobina de película delgada enrollada alrededor de un núcleo que es más estrecho que el cabezal de escritura. La bobina utiliza el efecto magneto-resistivo que capta la polarización y envía una corriente, que luego puede traducirse en un 0 o en 1.
