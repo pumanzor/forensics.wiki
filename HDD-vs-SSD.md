@@ -24,5 +24,10 @@ Las unidades de disco duro convencionales HDD almacenan datos en discos giratori
 
 En las computadoras de escritorio, las velocidades de 7.200 rpm son estándar, mientras que en las aplicaciones de alto rendimiento, 10k o 15k rpm es más común. Diferentes proveedores utilizan diferentes cantidades de estos discos uno encima del otro para multiplicar el espacio de almacenamiento.
 
+![hdd](https://github.com/pumanzor/forensics/blob/master/images/hdd.png)
 
+Entre estos discos se mueve un brazo actuador o slider y en el slider va montado un cabezal de lectura/escritura, el brazo del slider acerca las cabezas a los bits magnetizados para que sobrevuelen la superficie giratoria. 
 
+La superficie es muy lisa para proporcionar una lectura uniforme a las cabezas. El aire entre la cabeza y la superficie hará que la cabeza flote unos pocos nanómetros por encima de la superficie.
+
+Este efecto solo existe cuando los discos están en movimiento; de lo contrario, la cabeza estará en contacto con el disco. Por lo tanto, para evitar que las cabezas toquen la superficie de los discos mientras están quietos, se han usado dos enfoques diferentes. Los discos anteriores usaban una llamada zona de aterrizaje, un pequeño anillo en el disco cerca del centro con una textura apropiada. El brazo arrastraría la cabeza hacia este anillo antes de que la unidad se apague y los discos dejen de moverse.
