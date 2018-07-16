@@ -1,19 +1,22 @@
 En este capitulo se analizara desde el punto de vista forense las diferencias entre trabajar y operar sobre la recuperacion de informacion entre un disco duro rigido HDD y un disco de estado solido SDD, para ello nos debemos plantear las siguiente hipotesis.
 
 
-H1: los datos no son persistentes o solo parcialmente después de la eliminación en la memoria flash en comparación con las unidades de disco duro tradicionales.
+1.- Los datos no son persistentes o solo permanecen parcialmente después de la eliminación de ellos en la memoria flash en comparación con las unidades de disco duro tradicionales.(HDD)
 
-H2: Aún no existe un método aceptable para la adquisición de datos forenses en la memoria flash.
+2.- Aún no existe un método aceptable para la adquisición y recuperación de datos forenses en la memoria flash.
 
-H3: Se espera que la funcionalidad TRIM en unidades SSD sea responsable de la pérdida de datos.
+3.- Se espera que la funcionalidad TRIM en unidades SSD sea responsable de la pérdida de datos.
 
-H4: se espera que el tiempo de inactividad entre borrado y adquisición influya en el resultado de un proceso de recuperación.
+4.- Se espera que el tiempo de inactividad entre borrado y adquisición influya en el resultado de un proceso de recuperación.
 
-H5: se espera que el formateo de un medio influya en el resultado de un proceso de recuperación.
+5.- Se espera que el formateo de un medio influya en el resultado de un proceso de recuperación.
 
-Primer disco duro magnetico IBM Model 350: 1956 - 1200 RPM mismo principio de funcionamiento que los actuales, es decir un "platter" o disco con un film mangetico y un brazo con un cabezal de lecturra/escritura.
 
-Los tamaños se estadarizaron en los años 80s, con el drive de 3.5 y el de 2.5 Pulgadas.
+## Un poco de historia..
+
+Primer disco duro magnético IBM Model 350: 1956 - 1200 RPM mismo principio de funcionamiento que los actuales, es decir un "platter" o disco con un film mangnetico y un brazo con un cabezal de lectura/escritura.
+
+Los tamaños se estandarizaron en los años 80s, con el drive de 3.5 y el de 2.5 Pulgadas.
 
 Actualmente los discos duros internos corren a 7,2K rpm y los discos para laptop se mueven a 5400 rpm conectados mediante un bus SATA (serial ATA).
 
