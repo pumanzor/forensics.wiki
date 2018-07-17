@@ -97,3 +97,14 @@ Entonces, estos escenarios comunes muestran cuán imperfecta es la posición de 
 
 Entonces hay numerosos algoritmos, desarrollados a la manera de eliminar los datos en el camino, no dejarán huellas en los interpaquetes, y no serán recuperables. El método más común es el método de Gutmann, que básicamente incluye 35 pasadas de sobreescritura de las áreas con cadenas de impulsos altos y bajos, por lo que no deja lugar para detectar incluso firmas magnéticas pequeñas después.
 
+
+Los medios magnéticos se componen de pequeños dominios débiles en los que todos los momentos magnéticos están alineados en una dirección. Un dominio actúa como un imán débil alineado en alguna dirección aleatoria. Los datos sobrescritos se pueden representar en la siguiente figura:
+
+![over](https://github.com/pumanzor/forensics/blob/master/images/overwrite_hdd.png)
+
+
+Considere la superficie de una unidad de disco sobre la cual la información aún no se ha registrado. A medida que la cabeza magnética de las unidades pasa por el medio, los dominios se alinean debajo de su superficie. El área ubicada a una corta distancia de la generación de la cabeza al campo se conoce como el área de la franja. Aunque el campo magnético es más débil en el área de la franja, es lo suficientemente fuerte como para convertir un dominio más pequeño y débil en uno fuerte.
+
+Cuando la cabeza pasa por los medios una segunda vez, el campo magnético producido debajo de la cabeza es lo suficientemente fuerte como para cambiar la orientación de los dominios. Sin embargo, el campo generado en las áreas marginales no posee la fuerza para alterar los dominios marginales. Por lo tanto, en un caso ideal, la información original permanece en el área marginal. Los dominios de las áreas marginales se convierten a bits, que a su vez se ensamblan para formar elementos de datos.
+
+No es necesario observar los dominios magnéticos directamente. El método más directo es alinear un cabezal y un circuito modificados para rastrear un área marginal y leer la información de la manera normal. La condición del dominio se puede determinar por la fuerza y ​​la forma de la señal
