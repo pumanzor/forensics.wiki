@@ -4,9 +4,9 @@ La recuperación de datos es necesaria cuando el material fuente falla y no hay 
 
 Las formas más comunes de dañar discos duros incluyen:
 
-• Destruir físicamente el disco, dejándolo inutilizable.
-• Desmagnetización de la unidad para aleatorizar los dominios magnéticos; lo más probable es que la unidad quede inutilizable en el proceso.
-• Sobrescribir los datos de la unidad para que no pueda recuperarse.
+    • Destruir físicamente el disco, dejándolo inutilizable.
+    • Desmagnetización de la unidad para aleatorizar los dominios magnéticos; lo más probable es que la unidad quede inutilizable en el proceso.
+    • Sobrescribir los datos de la unidad para que no pueda recuperarse.
 
 Hay dos tipos de recuperación de datos. El primer tipo está relacionado con la falla de la unidad y es físico, como por ejemplo la falla del controlador o algún tipo de corrupción. Por lo general, significa que va a arreglar algún tipo de medio o realizar algún trabajo manual para reparar el contenido. 
 
