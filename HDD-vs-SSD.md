@@ -138,4 +138,6 @@ Se conocen dos enfoques diferentes, nivelación de desgaste dinámico y estátic
 
 Los datos siempre se escribirán en la siguiente celda libre con el nivel de envejecimiento mínimo. Al usar la nivelación dinámica, las células sin modificar permanecerán intactas; por lo tanto, no se garantiza el mismo desgaste. 
 
+![wear](https://github.com/pumanzor/forensics/blob/master/images/wearlevl.png)
+
 La nivelación estática hace la nivelación dinámica, pero además mueve las páginas estáticas periódicamente a otras páginas. Los datos en una de las páginas con la antigüedad mínima podrían trasladarse a una página media con antigüedad para liberar la celda y hacer que se pueda utilizar para nuevos datos. La nivelación del desgaste se realiza en segundo plano y para minimizar el impacto en el rendimiento, principalmente mientras la memoria está en modo de espera
