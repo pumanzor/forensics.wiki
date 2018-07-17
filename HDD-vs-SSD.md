@@ -72,3 +72,28 @@ Cada sector consiste en un encabezado, datos y tráiler. Ahora, lo que sucede en
 ![sector](https://github.com/pumanzor/forensics/blob/master/images/sektor-hdd2.jpg)
 
 Ahora el trailer es algo muy importante. Realiza una autoverificación del sector. Se ejecuta cada vez que el sector ha sido leído o escrito. Si el chequeo no está bien, entonces responde que este sector está dañado o es ilegible, lo que significa que algo malo ha sucedido y los datos en este sector no se pueden verificar si son correctos o simplemente son elementos aleatorios de impulsos magnéticos.
+
+Distancia entre sectores y cilindros
+
+Como se puede deducir, debe haber espacio libre entre cilindros y espacio libre entre sectores. Es esencial, porque el cabezal magnético no es absolutamente perfecto en el posicionamiento y también el plato no es absolutamente perfecto en la retención de datos. 
+
+O simplemente dicho, para evitar sobrescribir el siguiente sector, el disco duro debe dejar algo de espacio entre ellos para asegurarse de que todo esté bien.
+
+Los espacios entre cilindros se denominan espacios intercelulares y el espacio entre sectores se denomina espacio intersectorial. 
+
+Entonces, el espacio entre cilindros es algo muy esencial de entender. Si bien una cabeza no se posiciona tan bien sobre un cilindro, existe una pequeña posibilidad de que no escriba exactamente en el mismo lugar donde estaba el cilindro. Lo mismo ocurre con el borrado de datos, la re-escritura de datos y la restauración de datos. 
+
+Digamos que se ha escrito algo en el cilindro 1, cabeza 1, formando la pista 1. Entonces luego se elimina. Una vez eliminado, se asegura de escribir algo sobre la Pista 1, por lo que no se puede restaurar. Sin embargo, hay una buena oportunidad para que alguien restaure sus datos (por supuesto, no por un usuario casual) teniendo en cuenta los siguientes escenarios:
+
+## Escenario 1: 
+
+Al sobreescribir, la cabeza magnética no ha escrito exactamente sobre la Pista 1 (Cil 1, Cabeza 1), sino ligeramente hacia un lado, más cerca de la separación entre cilindros. Lo que significa que existe la posibilidad de leer la Pista 1 original, en unos pocos intentos (reposicionando la cabeza, mientras toca el lugar deseado de nuevo) con herramientas y software apropiados.
+
+## Escenario 2: 
+
+Al sobreescribir, la cabeza magnética ha escrito exactamente sobre la Pista 1 (Cil 1, Cabeza 1), sin embargo, todavía hay pequeñas huellas magnéticas de los datos originales anteriores en la brecha interciclar, que no se tocaron y se pueden leer forzando la cabeza para reposicionar sobre la brecha intercylinder con las herramientas y el software adecuado.
+
+Entonces, estos escenarios comunes muestran cuán imperfecta es la posición de la cabeza y por qué hay espacios entre sectores y cilindros. Es aceptado por un estándar común que un cabezal magnético puede tener hasta 30 posiciones diferentes sobre un cilindro, lo que básicamente significa que puede recuperar hasta 30 pistas diferentes de un solo cilindro / cabezal: 37 eliminaciones y sobrescrituras. Sin embargo, no es factible en el ambiente hogareño sin el equipo adecuado.
+
+Entonces hay numerosos algoritmos, desarrollados a la manera de eliminar los datos en el camino, no dejarán huellas en los interpaquetes, y no serán recuperables. El método más común es el método de Gutmann, que básicamente incluye 35 pasadas de sobreescritura de las áreas con cadenas de impulsos altos y bajos, por lo que no deja lugar para detectar incluso firmas magnéticas pequeñas después.
+
