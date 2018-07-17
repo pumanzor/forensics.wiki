@@ -109,3 +109,33 @@ Considere la superficie de una unidad de disco sobre la cual la información aú
 Cuando la cabeza pasa el sector una segunda vez, el campo magnético producido debajo de la cabeza es lo suficientemente fuerte como para cambiar la orientación de los dominios. Sin embargo, el campo generado en las áreas marginales no posee la fuerza para alterar los dominios marginales. Por lo tanto, en un caso ideal, la información original permanece en el área marginal. Los dominios de las áreas marginales se convierten a bits, que a su vez se ensamblan para formar elementos de datos.
 
 No es necesario observar los dominios magnéticos directamente. El método más directo es alinear un cabezal y un circuito modificados para rastrear un área marginal y leer la información de la manera normal. La condición del dominio se puede determinar por la fuerza y ​​la forma de la señal
+
+## Arquitectura de discos flash
+
+Lo que hace que la memoria flash sea más rápida, más eficiente en energía y más resistente a los golpes es la falta de partes móviles. No hay discos giratorios ni cabezas móviles que leen y escriben en un disco. 
+
+Los dispositivos de memoria flash son sistemas pequeños completos donde cada componente está soldado a una placa de circuito impreso (PCB). Las memorias semiconductoras (memorias flash) se pueden dividir en dos categorías principales: RAM (memoria de acceso aleatorio) y ROM (memoria de solo lectura). 
+
+Los datos en la memoria ROM solo se pueden escribir y la información se almacenará virtualmente para siempre, mientras que la memoria RAM es regrabable y pierde su información tan pronto como el dispositivo pierda potencia. En la década de 1970, se inventaron las primeras memorias no volátiles (NVM). La información almacenada en NVM se puede alterar, pero también se conserva después del apagado. 
+
+A principios de la década de 1990, las primeras NVM encontraron aplicación en memorias flash utilizadas para memorias USB y tarjetas de memoria flash. Existen dos tipos diferentes de memorias flash: NAND y NOR.
+
+## Memorias NAND Flash
+
+Las memorias flash como las tarjetas SD, unidades USB y SSD se basan en la memoria NAND; sus celdas se basan en la tecnología Floating Gate (FG), como la memoria NOR, aunque los chips NAND son más pequeños y más rápidos, cuestan aproximadamente el 60% del precio de un chip NOR equivalente para producir. El aspecto negativo es que no todas las celdas se pueden escribir y eliminar de forma independiente, sino que deben gestionarse en matrices de bytes, sectores y bloques, mientras que los chips NOR manejan cada celda de forma independiente.
+
+TRIM
+
+Una función importante de las SSD que no existe en las HDD es el comando TRIM. Trim es un atributo del comando ATA Set management y permite que el sistema operativo informe al SSD de los bloques eliminados. Le indicará al dispositivo qué bloques son seguros para eliminar
+
+Wear Leveling
+
+Cada celda NAND dentro de un chip Flash tiene una vida útil limitada. Tiene un número limitado de ciclos de escritura, por lo general garantizados para resistir más de 100 000 ciclos. Por lo general, no toda la información almacenada en un dispositivo cambia con la misma frecuencia. 
+
+Algunos datos se actualizan a menudo, mientras que otros datos pueden no cambiar durante un tiempo más largo. Para superar el desgaste de algunas celdas y básicamente dejar intactas otras, es importante mantener el envejecimiento de todas las celdas uniforme y al mínimo. 
+
+Se conocen dos enfoques diferentes, nivelación de desgaste dinámico y estático. La nivelación dinámica reasigna las direcciones LBA del sistema host a la siguiente página libre cuando el host escribe en la unidad o actualiza datos en una página. 
+
+Los datos siempre se escribirán en la siguiente celda libre con el nivel de envejecimiento mínimo. Al usar la nivelación dinámica, las células sin modificar permanecerán intactas; por lo tanto, no se garantiza el mismo desgaste. 
+
+La nivelación estática hace la nivelación dinámica, pero además mueve las páginas estáticas periódicamente a otras páginas. Los datos en una de las páginas con la antigüedad mínima podrían trasladarse a una página media con antigüedad para liberar la celda y hacer que se pueda utilizar para nuevos datos. La nivelación del desgaste se realiza en segundo plano y para minimizar el impacto en el rendimiento, principalmente mientras la memoria está en modo de espera
