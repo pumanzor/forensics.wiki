@@ -124,11 +124,11 @@ A principios de la década de 1990, las primeras NVM encontraron aplicación en 
 
 Las memorias flash como las tarjetas SD, unidades USB y SSD se basan en la memoria NAND; sus celdas se basan en la tecnología Floating Gate (FG), como la memoria NOR, aunque los chips NAND son más pequeños y más rápidos, cuestan aproximadamente el 60% del precio de un chip NOR equivalente para producir. El aspecto negativo es que no todas las celdas se pueden escribir y eliminar de forma independiente, sino que deben gestionarse en matrices de bytes, sectores y bloques, mientras que los chips NOR manejan cada celda de forma independiente.
 
-TRIM
+## TRIM
 
 Una función importante de las SSD que no existe en las HDD es el comando TRIM. Trim es un atributo del comando ATA Set management y permite que el sistema operativo informe al SSD de los bloques eliminados. Le indicará al dispositivo qué bloques son seguros para eliminar
 
-Wear Leveling
+## Wear Leveling
 
 Cada celda NAND dentro de un chip Flash tiene una vida útil limitada. Tiene un número limitado de ciclos de escritura, por lo general garantizados para resistir más de 100 000 ciclos. Por lo general, no toda la información almacenada en un dispositivo cambia con la misma frecuencia. 
 
@@ -141,3 +141,9 @@ Los datos siempre se escribirán en la siguiente celda libre con el nivel de env
 ![wear](https://github.com/pumanzor/forensics/blob/master/images/wearlevl.png)
 
 La nivelación estática hace la nivelación dinámica, pero además mueve las páginas estáticas periódicamente a otras páginas. Los datos en una de las páginas con la antigüedad mínima podrían trasladarse a una página media con antigüedad para liberar la celda y hacer que se pueda utilizar para nuevos datos. La nivelación del desgaste se realiza en segundo plano y para minimizar el impacto en el rendimiento, principalmente mientras la memoria está en modo de espera
+
+## Garbage Collection
+
+Cuando una dirección LBA ha sido asignada a una nueva página o el sistema de archivos ha ordenado a la memoria que elimine una dirección, la página no se borrará de inmediato, sino que se marcará para ser eliminada con el comando TRIM. Esto se debe a la limitación de hardware previamente mencionada de los chips NAND; un bloque contiene varias páginas y, por lo tanto, podría contener más datos que los datos que se eliminarán, pero solo se pueden eliminar bloques enteros. 
+
+La rutina de recolección de basura realiza un seguimiento de las páginas borradas y borra bloques enteros cuando todo un bloque está listo para ser eliminado. Si un bloque contiene demasiados archivos para eliminar o se deben crear más bloques vacíos, la recolección de elementos no utilizados moverá las páginas restantes a páginas diferentes antes de eliminar el bloque. Durante esta rutina, los bloques de datos que se van a eliminar se combinarán en bloques vacíos para poder eliminar otros. Esta operación se realiza en segundo plano y es como la nivelación del desgaste no visible para el sistema host
