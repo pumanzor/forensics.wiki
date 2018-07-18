@@ -23,3 +23,4 @@ Los SSD mantienen una capa de direccionamiento indirecto entre las direcciones d
 
 La capa de direccionamiento indirecto mejora el rendimiento y la confiabilidad de SSD al ocultar la interfaz que caracteriza este tipo de medios - de la memoria flash y administra su vida útil limitada, pero también puede producir copias de los datos que son invisibles para el usuario pero que un atacante sofisticado puede recuperar.
 
+Las diferencias entre los SSD y los discos duros hacen que sea incierto si las técnicas y los comandos desarrollados para los discos duros serán efectivos en los SSD.
