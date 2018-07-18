@@ -24,3 +24,17 @@ Los SSD mantienen una capa de direccionamiento indirecto entre las direcciones d
 La capa de direccionamiento indirecto mejora el rendimiento y la confiabilidad de SSD al ocultar la interfaz que caracteriza este tipo de medios - de la memoria flash y administra su vida útil limitada, pero también puede producir copias de los datos que son invisibles para el usuario pero que un atacante sofisticado puede recuperar.
 
 Las diferencias entre los SSD y los discos duros hacen que sea incierto si las técnicas y los comandos desarrollados para los discos duros serán efectivos en los SSD.
+
+La capacidad de borrar datos de manera confiable de un dispositivo de almacenamiento es fundamental para mantener la seguridad de esos datos. Este documento identifica y desarrolla métodos efectivos para borrar datos de unidades de estado sólido (SSD). 
+
+Sin embargo, antes de poder abordar estos objetivos, debemos comprender lo que significa sanitizar el almacenamiento. Esta sección establece esa definición al describir brevemente las técnicas utilizadas para borrar discos duros. Luego, explica por qué esas técnicas pueden no aplicarse a las SSD.
+
+En este documento, usaremos el término "sanitizar" para describir el proceso de borrar todo o parte de un dispositivo de almacenamiento de modo que los datos que contiene sean difíciles o imposibles de recuperar.
+
+Los datos en el almacenamiento lógicamente "sanitizados" no se pueden recuperar a través de interfaces de hardware estándar, como los comandos estándar ATA o SCSI. Los usuarios pueden sanitizar lógicamente todo un disco duro o un archivo individual al sobrescribir todo o parte de la unidad, respectivamente.
+
+El siguiente nivel es la sanitizacion digital. No es posible recuperar datos del almacenamiento sanitizado digitalmente a través de medios digitales, incluidos los comandos de los propios discos o unidades no documentados o mediante comandos del controlador o firmware del dispositivo. 
+
+En los discos, sobrescribir y luego eliminar un archivo es suficiente para la sanitizacion lógica y digital, con la advertencia de que la sobreescritura no puede sanitizar digitalmente los bloques defectuosos que la unidad ha retirado del uso. Como veremos, la complejidad de las SSD hace que sanitizarlas digitalmente sea más complicado.
+
+
