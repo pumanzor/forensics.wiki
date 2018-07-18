@@ -10,4 +10,4 @@ En tercer lugar, ninguna de las técnicas existentes de disco duro para la desin
 
 Esta tercera conclusión nos lleva a desarrollar extensiones de capa de traducción flash que explotan los detalles del comportamiento de la memoria flash para admitir de manera eficiente el borrado de archivos.
 
-En general, encontramos que la sanitización SSD confiable requiere operaciones de desinfección incorporadas y verificables
+En general, es posble encontrar que la sanitización SSD confiable requiere operaciones de desinfección incorporadas y verificables
