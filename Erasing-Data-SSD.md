@@ -37,4 +37,20 @@ El siguiente nivel es la sanitizacion digital. No es posible recuperar datos del
 
 En los discos, sobrescribir y luego eliminar un archivo es suficiente para la sanitizacion lógica y digital, con la advertencia de que la sobreescritura no puede sanitizar digitalmente los bloques defectuosos que la unidad ha retirado del uso. Como veremos, la complejidad de las SSD hace que sanitizarlas digitalmente sea más complicado.
 
+Las partes internas de una SSD difieren en casi todos los aspectos de un disco duro, por lo que es peligroso asumir que las técnicas de borrado que funcionan con discos duros también funcionarán para las SSD.
 
+## Desafios de las unidades SSD
+
+Los SSD usan memoria flash para almacenar datos. La memoria flash está dividida en páginas y bloques. Las operaciones a nivel de programa se aplican a las páginas y solo pueden cambiar de 1s a 0s. Las operaciones de borrado se aplican a los bloques y configuran todos los bits de un bloque en 1. 
+
+Como resultado, la actualización in situ no es posible. Normalmente hay 64-256 páginas en un bloque.
+
+Una capa de traducción flash (FTL) gestiona la asignación entre las direcciones de bloque lógico (LBA) que son visibles a través de la interfaz ATA o SCSI y las páginas físicas de la memoria flash. Debido a la falta de coincidencia en la granularidad entre las operaciones de borrado y el programa en flash, no es posible la actualización in situ del sector en el LBA.
+
+En cambio, para modificar un sector, el FTL escribirá los nuevos contenidos para el sector en otra ubicación y actualizará el mapa para que los nuevos datos aparezcan en el LBA objetivo. Como resultado, la versión anterior de los datos permanece en forma digital en la memoria flash. Nos referimos a estos datos "sobrantes" como restos digitales.
+
+Como las actualizaciones in situ no son posibles en las SSD, las técnicas de borrado basadas en sobreescritura que funcionan bien para las unidades de disco duro pueden no funcionar correctamente en las SSD. 
+
+Esas técnicas asumen que sobrescribir una porción del espacio LBA resulta en sobrescribir los mismos medios físicos que almacenaron los datos originales. La sobrescritura de datos en un disco SSD da como resultado la sanitizacion lógica (es decir, los datos no se pueden recuperar a través de la interfaz SATA o SCSI), pero no la sanitizacion digital.
+
+La cantidad de datos remanentes digitales en una SSD puede ser bastante grande. Los SSD contienen entre un 6 y un 25% más de almacenamiento flash físico de lo que anuncian como su capacidad lógica. La siguiente figura demuestra la existencia de los restos en una SSD. Por ejemplo al crear 1000 pequeños archivos en una SSD este puede contener hasta 16 copias obsoletas de algunos de los archivos. El FTL creó las copias durante la recolección de basura.
