@@ -10,4 +10,16 @@ En tercer lugar, ninguna de las técnicas existentes de disco duro para la desin
 
 Esta tercera conclusión nos lleva a desarrollar extensiones de capa de traducción flash que explotan los detalles del comportamiento de la memoria flash para admitir de manera eficiente el borrado de archivos.
 
-En general, es posble encontrar que la sanitización SSD confiable requiere operaciones de desinfección incorporadas y verificables
+En general, es posble encontrar que la sanitización SSD confiable requiere operaciones de desinfección incorporadas y verificables.
+
+
+A medida que los usuarios, las empresas y las reparticiones publicas y de gobierno almacenan más datos en medios digitales, la gestión y el acceso a ellos se vuelve cada vez más importante. La eliminación confiable de datos del almacenamiento persistente es un aspecto esencial de este proceso de administración y varias técnicas que borran de manera confiable los datos de los discos duros están disponibles como comandos incorporados ATA o SCSI.
+
+Estas técnicas proporcionan medios efectivos para sanitizar las unidades de discos duros (HDDs), ya sea archivos individuales que almacenan o la unidad en su totalidad. Los métodos de software generalmente implican sobreescribir todo o parte de la unidad varias veces con patrones diseñados específicamente para ocultar los datos remanentes. Los conjuntos de comandos ATA y SCSI incluyen comandos de "borrado seguro" (secure erase) que deben sanitizar un disco completo. La destrucción física y la desmagnetización también son efectivas.(degaussing)
+
+Las unidades de estado sólido (SSD) basadas en flash difieren de las unidades de disco duro tanto en la tecnología que utilizan para almacenar datos (chips flash frente a discos magnéticos) como en los algoritmos que utilizan para administrar y acceder a esos datos. 
+
+Los SSD mantienen una capa de direccionamiento indirecto entre las direcciones de bloque lógico que utilizan los sistemas informáticos para acceder a los datos y las direcciones flash sin formato que identifican el almacenamiento físico. 
+
+La capa de direccionamiento indirecto mejora el rendimiento y la confiabilidad de SSD al ocultar la interfaz que caracteriza este tipo de medios - de la memoria flash y administra su vida útil limitada, pero también puede producir copias de los datos que son invisibles para el usuario pero que un atacante sofisticado puede recuperar.
+
