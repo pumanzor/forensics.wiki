@@ -6,7 +6,8 @@ Cuando un archivo no se puede encriptar, la siguiente mejor opción para la tran
 
 Un estegosistema es el mecanismo que se usa para realizar la esteganografía . Los siguientes componentes forman un estegosistema:
 
-    • Mensaje incrustado: el mensaje secreto original que se oculta detrás del medio de cobertura
+    • Mensaje incrustado: el mensaje secreto original que se oculta detrás del 
+medio de cobertura
     • Medio de cobertura: el medio utilizado para ocultar el mensaje
     • Stego-key: la clave secreta utilizada para cifrar y descifrar el mensaje
     • Stego-medium: el medio de cobertura combinado y el mensaje incrustado
