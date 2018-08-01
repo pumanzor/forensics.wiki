@@ -1,3 +1,12 @@
+* Se piensa a menudo que Bitcoin es un medio anónimo de adquirir productos nefastos en línea.
+
+* ¿Es anónimo? Si y no.
+
+* Si bien los nombres no están asociados con las transacciones, los metadatos (datos sobre los datos) de las transacciones se registran y se puede acceder públicamente a cualquier persona, incluida la aplicación de la ley sin la necesidad de una citación o una causa probable.
+
+* La dirección de ambos monederos, la cantidad transferida y más se registran para cada transacción en esta "cadena de bloques".
+
+-------------------------------------
 Hay varias definiciones de blockchain; Depende de como ud lo vea. Si lo mira desde una perspectiva comercial, se puede definir en ese contexto, si lo toma desde una perspectiva técnica, puede definirlo en vista de eso.
 
 Blockchain en su núcleo es un ledger distribuido punto a punto que es criptográficamente seguro, de solo conexión, inmutable (extremadamente difícil de cambiar), y actualizable solo por consenso o acuerdo entre pares.
