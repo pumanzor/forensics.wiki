@@ -1,4 +1,4 @@
-* Se piensa a menudo que Bitcoin es un medio anónimo de adquirir productos nefastos en línea.
+* Se piensa a menudo que Bitcoin es un medio anónimo de adquirir productos prohibidos en línea.
 
 * ¿Es anónimo? Si y no.
 
