@@ -28,3 +28,27 @@ Si bien las direcciones pueden ser reutilizadas por el mismo usuario, las direcc
 ## Transacción
 
 Una transacción es la unidad fundamental de una cadena de bloques. Una transacción representa una transferencia de valor de una dirección a otra.
+
+## Bloquear
+
+Un bloque se compone de varias transacciones y algunos otros elementos, como el hash de bloque anterior (puntero de hash), la marca de tiempo y el nonce.
+
+## Red peer-to-peer
+
+Como su nombre lo indica, esta es una topología de red mediante la cual todos los compañeros pueden comunicarse entre sí y enviar y recibir mensajes.
+
+## Scripting o lenguaje de programación
+
+Este elemento realiza varias operaciones en una transacción. Los scripts de transacción son conjuntos de comandos predefinidos para que los nodos transfieran tokens de una dirección a otra y realicen otras funciones. Turing el lenguaje de programación completo es una característica deseable de blockchains; sin embargo, la seguridad de tales idiomas es una pregunta clave y un área de investigación importante y en curso.
+
+## Máquina virtual
+
+Esta es una extensión de un script de transacción. Una máquina virtual permite que el código completo de Turing se ejecute en una cadena de bloques (como contratos inteligentes), mientras que un script de transacción se puede limitar en su funcionamiento. Las máquinas virtuales no están disponibles en todas las blockchains; sin embargo, varios blockchains usan máquinas virtuales para ejecutar programas, por ejemplo
+
+## Máquina virtual de Ethereum
+
+(EVM) y Chain Virtual Machine (CVM).
+
+## State Machine
+
+Una cadena de bloques se puede ver como un mecanismo de transición de estado por el cual un estado se modifica de su forma inicial a la siguiente y finalmente a una forma final como resultado de un proceso de validación y ejecución de transacción por nodos.
